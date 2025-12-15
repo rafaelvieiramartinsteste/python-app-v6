@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: python-app-v6
+  description: Python app that displays time - named python-app-v6
+  annotations:
+    github.com/project-slug: rafaelvieira96/python-app-v6
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
